@@ -1,0 +1,151 @@
+{
+  "id": "my-shared-compendia-fabula-ultima",
+  "title": "My Shared Compendia Fabula Ultima",
+  "description": "Creates default set of compendia that are shared across Foundry VTT worlds hosted on the same server.",
+  "authors": [
+    {
+      "name": "Michael Baglio"
+    }
+  ],
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "10",
+    "verified": "13.350"
+  },
+  "packs": [
+    {
+      "name": "bestiary",
+      "system": "projectfu",
+      "label": "Bestiary (shared)",
+      "path": "./packs/bestiary.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "bestiaryfeatures",
+      "system": "projectfu",
+      "label": "Bestiary Features (shared)",
+      "path": "./packs/bestiaryfeatures.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "charactercreation",
+      "system": "projectfu",
+      "label": "Character Creation (shared)",
+      "path": "./packs/charactercreation.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER", 
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "effects",
+      "system": "projectfu",
+      "label": "Effects (shared)",
+      "path": "./packs/effects.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "equipment",
+      "system": "projectfu",
+      "label": "Equipment (shared)",
+      "path": "./packs/equipment.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "scenes",
+      "system": "projectfu",
+      "label": "Scenes (shared)",
+      "path": "./packs/scenes.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Scene",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "journalentries",
+      "system": "projectfu",
+      "label": "Journal Entries (shared)",
+      "path": "./packs/journalentry.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "JournalEntry",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "system": "projectfu",
+      "label": "Macros (shared)",
+      "path": "./packs/macro.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "rolltables",
+      "system": "projectfu",
+      "label": "Roll Tables (shared)",
+      "path": "./packs/rolltables.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "My Shared Compendia Fabula Ultima",
+      "sorting": "m",
+      "packs": [
+        "bestiary",
+        "bestiaryfeatures",
+        "charactercreation",
+        "effects",
+        "equipment",
+        "scenes",
+        "journalentries",
+        "macros",
+        "rolltables"
+      ]
+    }
+  ]
+}
