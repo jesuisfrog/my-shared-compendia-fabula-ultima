@@ -6,7 +6,7 @@ A Foundry VTT module to share Data between Fabula Ultima worlds via compendia.
 
 1. Go to the Add-on Modules tab within the FoundryVTT Configuration and Setup page.
 2. Click the `Install Module` button.
-3. Paste the Module's [Manifest URL](xxx)
+3. Paste the Module's [Manifest URL](https://github.com/jesuisfrog/my-shared-compendia-fabula-ultima/releases/download/v1.0.0/module.json)
    into the `Manifest URL` field.
 4. Click the `Install` button.
 
