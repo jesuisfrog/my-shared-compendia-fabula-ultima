@@ -24,7 +24,7 @@ A Foundry VTT module to share Data between Fabula Ultima worlds via compendia.
        ![locked-module](resources/images/locked-module.webp)
 - Option 2: Updating your `module.json` file:
   1. Go to the Module's installation folder within foundry (`~/Data/modules/my-shared-compendia-fabula-ultima`) and update the `module.json` file.
-  2. Remove lines 68-69 (`download` and `manifest`) and save the file.
+  2. Remove lines 150-151 (`download` and `manifest`) and save the file.
   3. Restart Foundry to reload the module.
 
 ### Unlock your Compendia!
@@ -47,7 +47,7 @@ This module comes with 9 Default compendia:
 
 ## Customize
 
-To change the default setup, edit the `module.json` file. All compendia are defined within the "packs" attribute beginning with line 18.
+To change the default setup, edit the `module.json` file. All compendia are defined within the "packs" attribute beginning with line 15. Update the `packFolders` section starting at line 134 to keep your new additions within the pre-made Compendium folder.
 
 For example:
 
@@ -67,7 +67,20 @@ For example:
       },
       "flags": {}
     }
-  ]
+  ],
+    {
+      "name": "my-custom-items",
+      "system": "projectfu",
+      "label": "My Custom Items",
+      "path": "./packs/mycustomitems.db",
+      "module": "my-shared-compendia-fabula-ultima",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
 }
 ```
 
